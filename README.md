@@ -2,7 +2,9 @@
 
 Driveuz Super App’ning Android versiyasi. iOS loyihasiga tegilmagan.
 
-Android telefonda ochish: GitHub Pages linki.
+Android telefonda ochish: https://ramzbek08.github.io/driveuz-android/
+
+Repo: https://github.com/ramzbek08/driveuz-android
 
 Kirish:
 
