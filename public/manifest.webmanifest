@@ -1,0 +1,20 @@
+{
+  "name": "D-market",
+  "short_name": "D-market",
+  "description": "Driveuz Super App Android",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6f6",
+  "theme_color": "#0f8f86",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
